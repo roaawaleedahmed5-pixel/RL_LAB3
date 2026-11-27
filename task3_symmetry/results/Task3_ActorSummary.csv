@@ -1,0 +1,4 @@
+Action,MeanError,MaxError
+Forward force,0.2744668,1.969582
+Turning torque,0.3242332,1.984726
+Combined L2 error,0.5643901,2.57202
